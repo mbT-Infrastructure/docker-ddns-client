@@ -1,0 +1,16 @@
+services:
+
+    ddns-client:
+        container_name: ddns-client
+        build: .
+        # command: ["ddclient", "--help"]
+        # command: ["ddclient", "--list-protocols"]
+        # command: ["ddclient", "--list-web-services"]
+        environment:
+            - DOMAIN=
+            - INTERVAL=0
+            - IP_SERVICE=https://ip4only.me/api/
+            - PROTOCOL=dyndns2
+            - SERVER=
+            - USERNAME=
+            - PASSWORD=
